@@ -29,7 +29,7 @@ You wake up on a small tropical island after a shipwreck. The islands have almos
 ## Compatibility
 
 - **Fabric** (needs Fabric API), **NeoForge** and **Forge**.
-- Minecraft 1.20.4 to 1.21.11 and 26.4 on all three loaders; 1.20.1 on Fabric and Forge.
+- Minecraft 1.20.4 to 1.21.11 and 26.4 on all three loaders; 1.18.2, 1.19.2, 1.19.4 and 1.20.1 on Fabric and Forge.
 - Optional: JEI, Jade, Mod Menu (Config button on Fabric).
 - Works with Sodium and Iris. With an Iris shader pack the depth fog may not show.
 - You can change sea life and monster spawns, pressure damage, boiler explosions and the depth fog from the Config button or `config/abyss_lost_ocean.json`.
