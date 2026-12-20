@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "R",
+    "J",
+    "B"
+  ],
+  "key": {
+    "R": "#abyss_lost_ocean:cordage",
+    "J": "abyss_lost_ocean:jellyfish_gel",
+    "B": "minecraft:glass_bottle"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:gel_lantern",
+    "count": 1
+  }
+}

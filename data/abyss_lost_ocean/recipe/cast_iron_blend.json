@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:ingots/iron",
+    "#c:ingots/iron",
+    "#c:ingots/iron",
+    "minecraft:charcoal"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:cast_iron_blend",
+    "count": 3
+  }
+}

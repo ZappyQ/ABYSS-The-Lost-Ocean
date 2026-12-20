@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:whale_bone_block"
+  ],
+  "result": {
+    "id": "minecraft:bone_meal",
+    "count": 9
+  },
+  "group": "bonemeal"
+}

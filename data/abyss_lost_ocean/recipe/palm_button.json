@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "abyss_lost_ocean:palm_planks"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:palm_button",
+    "count": 1
+  },
+  "group": "wooden_button"
+}

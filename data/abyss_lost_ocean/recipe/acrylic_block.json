@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "abyss_lost_ocean:acrylic_sheet",
+    "abyss_lost_ocean:acrylic_sheet"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:acrylic_block",
+    "count": 1
+  }
+}

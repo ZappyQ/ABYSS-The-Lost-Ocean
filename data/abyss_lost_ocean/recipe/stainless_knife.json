@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "#c:ingots/stainless_steel",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:stainless_knife",
+    "count": 1
+  }
+}

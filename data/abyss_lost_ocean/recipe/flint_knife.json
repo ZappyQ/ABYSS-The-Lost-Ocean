@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:flint",
+    "minecraft:stick",
+    "#abyss_lost_ocean:cordage"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:flint_knife",
+    "count": 1
+  }
+}

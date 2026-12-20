@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:chalk"
+  ],
+  "result": {
+    "id": "minecraft:white_dye",
+    "count": 1
+  },
+  "group": "white_dye"
+}

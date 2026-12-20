@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "W",
+    "W",
+    "W"
+  ],
+  "key": {
+    "W": "#c:ingots/wrought_iron"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:line_shaft",
+    "count": 4
+  }
+}

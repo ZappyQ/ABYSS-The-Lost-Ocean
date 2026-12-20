@@ -1,0 +1,15 @@
+{
+  "type": "abyss_lost_ocean:distillation",
+  "input": {
+    "in1": {
+      "id": "abyss_lost_ocean:chamber_acid",
+      "count": 4
+    }
+  },
+  "output": {
+    "out1": {
+      "id": "abyss_lost_ocean:oil_of_vitriol",
+      "count": 2
+    }
+  }
+}

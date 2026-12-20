@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "abyss_lost_ocean:cylinder_mould",
+    "#c:ingots/cast_iron",
+    "#c:ingots/cast_iron",
+    "#c:ingots/cast_iron",
+    "#c:ingots/cast_iron"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:cast_iron_cylinder",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BQB",
+    "SLS",
+    "BCB"
+  ],
+  "key": {
+    "B": "#c:ingots/brass",
+    "Q": "#abyss_lost_ocean:viewports",
+    "S": "#c:plates/copper",
+    "L": "abyss_lost_ocean:light_bulb",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:searchlight",
+    "count": 1
+  }
+}

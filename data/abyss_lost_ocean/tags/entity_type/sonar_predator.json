@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "abyss_lost_ocean:reef_shark",
+    "abyss_lost_ocean:tiger_shark",
+    "abyss_lost_ocean:sleeper_shark",
+    "abyss_lost_ocean:goblin_shark",
+    "abyss_lost_ocean:cookiecutter_shark",
+    "abyss_lost_ocean:barracuda",
+    "abyss_lost_ocean:moray",
+    "abyss_lost_ocean:conger",
+    "abyss_lost_ocean:humboldt_squid",
+    "abyss_lost_ocean:anglerfish",
+    "abyss_lost_ocean:gulper_eel",
+    "abyss_lost_ocean:box_jellyfish",
+    "minecraft:guardian",
+    "minecraft:elder_guardian",
+    "minecraft:drowned"
+  ]
+}

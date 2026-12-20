@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "T T",
+    "T T",
+    "GCG"
+  ],
+  "key": {
+    "T": "#c:plates/titanium",
+    "G": "abyss_lost_ocean:gasket",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:flare_tubes",
+    "count": 1
+  }
+}

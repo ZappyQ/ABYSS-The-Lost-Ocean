@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "abyss_lost_ocean:quartz_crystal",
+  "result": {
+    "id": "abyss_lost_ocean:quartz_plate",
+    "count": 2
+  }
+}

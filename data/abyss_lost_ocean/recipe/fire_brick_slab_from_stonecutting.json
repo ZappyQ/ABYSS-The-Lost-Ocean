@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "abyss_lost_ocean:fire_bricks",
+  "result": {
+    "id": "abyss_lost_ocean:fire_brick_slab",
+    "count": 2
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "abyss_lost_ocean:fitting_mould",
+    "#c:ingots/bronze"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:bronze_fitting",
+    "count": 1
+  }
+}

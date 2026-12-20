@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "abyss_lost_ocean:seep_carbonate_bricks"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:seep_carbonate_brick_stairs",
+    "count": 4
+  }
+}

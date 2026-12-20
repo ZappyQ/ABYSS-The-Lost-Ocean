@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GQG",
+    "WVW",
+    "PCP"
+  ],
+  "key": {
+    "G": "abyss_lost_ocean:gasket",
+    "Q": "#abyss_lost_ocean:viewports",
+    "W": "#c:wires/copper",
+    "V": "abyss_lost_ocean:glass_bulb",
+    "P": "#c:plates/steel",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:strobe_light",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:copper_ring",
+    "abyss_lost_ocean:copper_ring",
+    "abyss_lost_ocean:tarred_cordage"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:gasket",
+    "count": 2
+  },
+  "group": "gasket"
+}

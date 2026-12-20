@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SC",
+    "SC"
+  ],
+  "key": {
+    "S": "minecraft:stick",
+    "C": "abyss_lost_ocean:sailcloth"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:windmill_sail",
+    "count": 1
+  }
+}

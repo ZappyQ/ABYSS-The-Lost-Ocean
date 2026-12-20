@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RMR",
+    "PGP",
+    "BCB"
+  ],
+  "key": {
+    "R": "abyss_lost_ocean:hydraulic_ram",
+    "M": "abyss_lost_ocean:electric_motor",
+    "P": "#c:plates/steel",
+    "G": "abyss_lost_ocean:gasket",
+    "B": "#c:ingots/brass",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:abrasive_cutter",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:bakelite_block"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:phenolic_resin",
+    "count": 4
+  }
+}

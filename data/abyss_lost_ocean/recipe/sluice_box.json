@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "P P",
+    "RFR",
+    "SSS"
+  ],
+  "key": {
+    "P": "abyss_lost_ocean:palm_planks",
+    "R": "minecraft:iron_bars",
+    "F": "abyss_lost_ocean:palm_fiber",
+    "S": "abyss_lost_ocean:palm_slab"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:sluice_box",
+    "count": 1
+  }
+}

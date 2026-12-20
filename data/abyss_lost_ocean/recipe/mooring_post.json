@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "BIC",
+    " I "
+  ],
+  "key": {
+    "S": "#c:plates/steel",
+    "B": "abyss_lost_ocean:brass_fitting",
+    "I": "#c:ingots/cast_iron",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:mooring_post",
+    "count": 1
+  }
+}

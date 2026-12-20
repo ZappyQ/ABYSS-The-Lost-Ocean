@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CSF",
+    "IBI"
+  ],
+  "key": {
+    "C": "abyss_lost_ocean:cast_iron_cylinder",
+    "S": "#c:ingots/steel",
+    "F": "abyss_lost_ocean:cast_iron_flywheel",
+    "I": "#c:ingots/cast_iron",
+    "B": "abyss_lost_ocean:brass_fitting"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:steam_engine",
+    "count": 1
+  }
+}

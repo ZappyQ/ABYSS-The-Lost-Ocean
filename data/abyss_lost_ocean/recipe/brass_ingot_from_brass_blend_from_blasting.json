@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": "abyss_lost_ocean:brass_blend",
+  "result": {
+    "id": "abyss_lost_ocean:brass_ingot",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 100,
+  "group": "brass_ingot"
+}

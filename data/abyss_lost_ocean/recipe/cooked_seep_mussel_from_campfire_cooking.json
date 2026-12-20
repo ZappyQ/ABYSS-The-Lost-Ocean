@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": "abyss_lost_ocean:seep_mussel",
+  "result": {
+    "id": "abyss_lost_ocean:cooked_seep_mussel",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

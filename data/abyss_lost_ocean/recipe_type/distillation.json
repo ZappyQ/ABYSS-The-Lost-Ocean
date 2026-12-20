@@ -1,0 +1,27 @@
+{
+  "background": "abyss_lost_ocean:gui/recipe/distillation",
+  "input_slots": {
+    "in1": {
+      "x": 10,
+      "y": 10
+    }
+  },
+  "output_slots": {
+    "out1": {
+      "x": 94,
+      "y": 10
+    },
+    "out2": {
+      "x": 130,
+      "y": 10
+    },
+    "out3": {
+      "x": 166,
+      "y": 10
+    },
+    "out4": {
+      "x": 202,
+      "y": 10
+    }
+  }
+}

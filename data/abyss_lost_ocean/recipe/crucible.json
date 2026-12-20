@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "abyss_lost_ocean:unfired_crucible",
+  "result": {
+    "id": "abyss_lost_ocean:crucible",
+    "count": 1
+  },
+  "experience": 0.3,
+  "cookingtime": 200
+}

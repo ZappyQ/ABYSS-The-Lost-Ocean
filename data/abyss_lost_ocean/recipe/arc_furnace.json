@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WMW",
+    "F F",
+    "PWP"
+  ],
+  "key": {
+    "W": "#c:wires/copper",
+    "M": "abyss_lost_ocean:electric_motor",
+    "F": "abyss_lost_ocean:fire_bricks",
+    "P": "#c:plates/steel"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:arc_furnace",
+    "count": 1
+  }
+}

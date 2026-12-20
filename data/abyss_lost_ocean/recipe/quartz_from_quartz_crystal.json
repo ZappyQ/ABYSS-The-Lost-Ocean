@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:quartz_crystal"
+  ],
+  "result": {
+    "id": "minecraft:quartz",
+    "count": 1
+  }
+}

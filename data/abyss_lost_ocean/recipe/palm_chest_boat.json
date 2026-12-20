@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:chest",
+    "abyss_lost_ocean:palm_boat"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:palm_chest_boat",
+    "count": 1
+  },
+  "group": "chest_boat"
+}

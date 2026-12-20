@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "P P",
+    "PGP",
+    "FCF"
+  ],
+  "key": {
+    "P": "#c:plates/steel",
+    "G": "abyss_lost_ocean:gasket",
+    "F": "abyss_lost_ocean:brass_fitting",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:flare_launcher",
+    "count": 1
+  }
+}

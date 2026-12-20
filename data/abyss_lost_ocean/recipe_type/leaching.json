@@ -1,0 +1,31 @@
+{
+  "background": "abyss_lost_ocean:gui/recipe/leaching",
+  "input_slots": {
+    "in1": {
+      "x": 10,
+      "y": 10
+    },
+    "in2": {
+      "x": 46,
+      "y": 10
+    },
+    "in3": {
+      "x": 82,
+      "y": 10
+    }
+  },
+  "output_slots": {
+    "out1": {
+      "x": 166,
+      "y": 10
+    },
+    "out2": {
+      "x": 202,
+      "y": 10
+    },
+    "out3": {
+      "x": 238,
+      "y": 10
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "S S",
+    "I I"
+  ],
+  "key": {
+    "S": "abyss_lost_ocean:shark_skin",
+    "I": "#c:ingots/iron"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:diving_boots",
+    "count": 1
+  }
+}

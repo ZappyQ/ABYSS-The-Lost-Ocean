@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:fused_quartz_blank",
+    "abyss_lost_ocean:steel_ring",
+    "abyss_lost_ocean:gasket",
+    "abyss_lost_ocean:gasket"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:quartz_viewport",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TFT",
+    "T T",
+    "TGT"
+  ],
+  "key": {
+    "T": "#c:plates/titanium",
+    "F": "#abyss_lost_ocean:fittings",
+    "G": "abyss_lost_ocean:gasket"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:titanium_ballast_tank",
+    "count": 2
+  }
+}

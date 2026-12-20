@@ -1,0 +1,16 @@
+{
+  "type": "abyss_lost_ocean:crucible",
+  "input": {
+    "in1": {
+      "id": "abyss_lost_ocean:nickel_sulfate",
+      "count": 2
+    },
+    "in2": "minecraft:charcoal"
+  },
+  "output": {
+    "out1": {
+      "id": "abyss_lost_ocean:nickel_ingot",
+      "count": 1
+    }
+  }
+}

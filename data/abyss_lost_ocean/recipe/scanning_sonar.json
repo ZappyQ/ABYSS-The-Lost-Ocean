@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TWT",
+    "LBL",
+    "GCG"
+  ],
+  "key": {
+    "T": "#c:plates/titanium",
+    "W": "#c:wires/copper",
+    "L": "abyss_lost_ocean:langevin_transducer",
+    "B": "abyss_lost_ocean:glass_bulb",
+    "G": "abyss_lost_ocean:gasket",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:scanning_sonar",
+    "count": 1
+  }
+}

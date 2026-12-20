@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:palm_leaves",
+    "abyss_lost_ocean:palm_leaves",
+    "abyss_lost_ocean:palm_leaves",
+    "abyss_lost_ocean:palm_cordage"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:abyss_guide",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "abyss_lost_ocean:crucible",
+  "input": {
+    "in1": {
+      "id": "abyss_lost_ocean:palm_fiber",
+      "count": 4
+    },
+    "in2": "minecraft:charcoal"
+  },
+  "output": {
+    "out1": {
+      "id": "abyss_lost_ocean:carbon_filament",
+      "count": 4
+    }
+  }
+}

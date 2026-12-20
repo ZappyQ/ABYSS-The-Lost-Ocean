@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "abyss_lost_ocean:pressure",
+    "abyss_lost_ocean:electric_shock",
+    "abyss_lost_ocean:brine",
+    "abyss_lost_ocean:implosion"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "SFS",
+    "LLL"
+  ],
+  "key": {
+    "S": "minecraft:stick",
+    "F": "abyss_lost_ocean:palm_fiber",
+    "L": "#minecraft:logs"
+  },
+  "result": {
+    "id": "minecraft:campfire",
+    "count": 1
+  }
+}

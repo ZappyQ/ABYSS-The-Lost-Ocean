@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#abyss_lost_ocean:oily_fish",
+    "#abyss_lost_ocean:oily_fish",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:bottled_fish_offal",
+    "count": 1
+  }
+}

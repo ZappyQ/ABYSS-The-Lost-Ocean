@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "C",
+    "S",
+    "S"
+  ],
+  "key": {
+    "C": "#abyss_lost_ocean:cordage",
+    "S": "minecraft:cobblestone"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:ballast_stone",
+    "count": 1
+  }
+}

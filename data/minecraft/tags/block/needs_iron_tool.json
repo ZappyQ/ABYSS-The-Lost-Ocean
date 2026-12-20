@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "abyss_lost_ocean:quartz_vein",
+    "abyss_lost_ocean:steel_block",
+    "abyss_lost_ocean:chromitite_ore",
+    "abyss_lost_ocean:wreck_safe"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " T ",
+    "BLB",
+    "BCB"
+  ],
+  "key": {
+    "T": "abyss_lost_ocean:thick_glass",
+    "B": "#c:ingots/brass",
+    "L": "abyss_lost_ocean:light_bulb",
+    "C": "abyss_lost_ocean:portable_cell"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:diving_lamp",
+    "count": 1
+  }
+}

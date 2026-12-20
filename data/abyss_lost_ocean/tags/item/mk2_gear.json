@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "abyss_lost_ocean:pan_tilt_searchlight",
+    "abyss_lost_ocean:flare_tubes",
+    "abyss_lost_ocean:sail_strobe",
+    "abyss_lost_ocean:colour_pan_camera",
+    "abyss_lost_ocean:scanning_sonar",
+    "abyss_lost_ocean:titanium_arm",
+    "abyss_lost_ocean:deep_sea_drill",
+    "abyss_lost_ocean:carousel_sampler",
+    "abyss_lost_ocean:titanium_basket"
+  ]
+}

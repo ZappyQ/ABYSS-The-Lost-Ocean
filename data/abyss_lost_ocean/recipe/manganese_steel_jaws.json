@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "M M",
+    "M M"
+  ],
+  "key": {
+    "M": "#c:ingots/manganese_steel"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:manganese_steel_jaws",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SBS",
+    "PCP",
+    "PPP"
+  ],
+  "key": {
+    "S": "#c:ingots/steel",
+    "B": "#c:ingots/brass",
+    "C": "minecraft:chest",
+    "P": "abyss_lost_ocean:palm_planks"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:shipyard",
+    "count": 1
+  }
+}

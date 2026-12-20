@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "#c:nuggets/lead"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:lead_ingot",
+    "count": 1
+  },
+  "group": "lead_ingot"
+}

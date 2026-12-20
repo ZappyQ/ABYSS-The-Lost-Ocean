@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "T",
+    "T"
+  ],
+  "key": {
+    "T": "#c:ingots/titanium"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:titanium_frame",
+    "count": 1
+  }
+}

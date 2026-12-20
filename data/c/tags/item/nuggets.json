@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "#c:nuggets/tin",
+    "#c:nuggets/zinc",
+    "#c:nuggets/bronze",
+    "#c:nuggets/brass",
+    "#c:nuggets/lead",
+    "#c:nuggets/steel",
+    "#c:nuggets/iron",
+    "#c:nuggets/gold"
+  ]
+}

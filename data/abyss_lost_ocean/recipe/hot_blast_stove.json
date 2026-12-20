@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "CFC",
+    "BIB"
+  ],
+  "key": {
+    "B": "abyss_lost_ocean:fire_brick",
+    "C": "#c:ingots/cast_iron",
+    "F": "abyss_lost_ocean:fire_bricks",
+    "I": "minecraft:iron_bars"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:hot_blast_stove",
+    "count": 1
+  }
+}

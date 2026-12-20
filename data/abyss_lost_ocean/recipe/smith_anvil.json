@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    " I ",
+    "III"
+  ],
+  "key": {
+    "C": "#c:storage_blocks/cast_iron",
+    "I": "#c:ingots/cast_iron"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:smith_anvil",
+    "count": 1
+  }
+}

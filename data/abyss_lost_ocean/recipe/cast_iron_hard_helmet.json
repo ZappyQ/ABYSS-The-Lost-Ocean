@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PWP",
+    "WFW",
+    "GWG"
+  ],
+  "key": {
+    "P": "abyss_lost_ocean:cast_iron_hull_plate",
+    "W": "abyss_lost_ocean:thick_glass_pane",
+    "F": "#abyss_lost_ocean:fittings",
+    "G": "abyss_lost_ocean:gasket"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:cast_iron_hard_helmet",
+    "count": 1
+  },
+  "group": "hard_helmet"
+}

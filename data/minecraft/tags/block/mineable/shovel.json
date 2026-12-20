@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "abyss_lost_ocean:tin_gravel",
+    "abyss_lost_ocean:black_sand",
+    "abyss_lost_ocean:bitumen",
+    "abyss_lost_ocean:oil_seep",
+    "abyss_lost_ocean:guano"
+  ]
+}

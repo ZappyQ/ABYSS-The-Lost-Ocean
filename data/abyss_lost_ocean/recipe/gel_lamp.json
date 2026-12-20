@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "R",
+    "J",
+    "G"
+  ],
+  "key": {
+    "R": "#abyss_lost_ocean:cordage",
+    "J": "abyss_lost_ocean:jellyfish_gel",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:gel_lamp",
+    "count": 1
+  }
+}

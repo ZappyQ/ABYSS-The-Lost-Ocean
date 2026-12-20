@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:blubber",
+    "abyss_lost_ocean:blubber",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:bottled_blubber",
+    "count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:ingots/steel"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:steel_nugget",
+    "count": 9
+  }
+}

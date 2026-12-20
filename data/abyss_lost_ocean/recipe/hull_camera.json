@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GQG",
+    "BVB",
+    " C "
+  ],
+  "key": {
+    "G": "abyss_lost_ocean:gasket",
+    "Q": "#abyss_lost_ocean:viewports",
+    "B": "#c:ingots/brass",
+    "V": "abyss_lost_ocean:glass_bulb",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:hull_camera",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "abyss_lost_ocean:slag",
+    "abyss_lost_ocean:slag",
+    "abyss_lost_ocean:slag",
+    "abyss_lost_ocean:slag"
+  ],
+  "result": {
+    "id": "minecraft:gravel",
+    "count": 2
+  }
+}

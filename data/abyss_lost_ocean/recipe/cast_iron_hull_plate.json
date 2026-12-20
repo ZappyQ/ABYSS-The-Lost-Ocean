@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "abyss_lost_ocean:plate_mould",
+    "#c:ingots/cast_iron",
+    "#c:ingots/cast_iron",
+    "#c:ingots/cast_iron"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:cast_iron_hull_plate",
+    "count": 1
+  }
+}

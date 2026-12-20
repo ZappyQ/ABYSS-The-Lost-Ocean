@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": "abyss_lost_ocean:raw_octopus",
+  "result": {
+    "id": "abyss_lost_ocean:cooked_octopus",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

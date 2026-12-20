@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": "abyss_lost_ocean:crab_meat",
+  "result": {
+    "id": "abyss_lost_ocean:cooked_crab_meat",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

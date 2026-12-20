@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RMR",
+    "TGT",
+    "ICI"
+  ],
+  "key": {
+    "R": "abyss_lost_ocean:hydraulic_ram",
+    "M": "abyss_lost_ocean:electric_motor",
+    "T": "#c:plates/titanium",
+    "G": "abyss_lost_ocean:gasket",
+    "I": "#c:ingots/titanium",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:deep_sea_drill",
+    "count": 1
+  }
+}

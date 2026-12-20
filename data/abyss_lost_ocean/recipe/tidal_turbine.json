@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BSB",
+    "GDG",
+    "SCS"
+  ],
+  "key": {
+    "B": "#c:ingots/bronze",
+    "S": "#c:plates/steel",
+    "G": "abyss_lost_ocean:gasket",
+    "D": "abyss_lost_ocean:gramme_dynamo",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:tidal_turbine",
+    "count": 1
+  }
+}

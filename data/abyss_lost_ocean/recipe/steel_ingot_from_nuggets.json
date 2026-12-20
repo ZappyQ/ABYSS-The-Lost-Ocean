@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "#c:nuggets/steel"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:steel_ingot",
+    "count": 1
+  },
+  "group": "steel_ingot"
+}

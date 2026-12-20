@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "#c:nuggets/brass"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:brass_ingot",
+    "count": 1
+  },
+  "group": "brass_ingot"
+}

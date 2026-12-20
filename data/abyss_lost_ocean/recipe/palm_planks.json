@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "#abyss_lost_ocean:palm_logs"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:palm_planks",
+    "count": 4
+  },
+  "group": "planks"
+}

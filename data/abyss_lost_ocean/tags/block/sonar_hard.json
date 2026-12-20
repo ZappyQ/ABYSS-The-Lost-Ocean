@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:planks",
+    "#minecraft:logs",
+    "#minecraft:wooden_slabs",
+    "#minecraft:wooden_stairs",
+    "#minecraft:wooden_fences",
+    "minecraft:chest",
+    "minecraft:barrel",
+    "minecraft:iron_block",
+    "minecraft:iron_bars",
+    "abyss_lost_ocean:sub_wreckage",
+    "abyss_lost_ocean:whale_bone_block",
+    "abyss_lost_ocean:whale_vertebra",
+    "abyss_lost_ocean:whale_rib",
+    "abyss_lost_ocean:rusted_hull_plate",
+    "abyss_lost_ocean:rusted_steel_beam",
+    "abyss_lost_ocean:sunken_cannon",
+    "abyss_lost_ocean:bronze_propeller",
+    "abyss_lost_ocean:wreck_safe"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "abyss_lost_ocean:rolling",
+  "input": {
+    "in1": "#c:ingots/stainless_steel"
+  },
+  "output": {
+    "out1": {
+      "id": "abyss_lost_ocean:stainless_steel_sheet",
+      "count": 1
+    }
+  }
+}

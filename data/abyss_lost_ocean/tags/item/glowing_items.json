@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:glowstone_dust",
+    "minecraft:glow_ink_sac",
+    "minecraft:glow_berries",
+    "minecraft:blaze_rod",
+    "minecraft:blaze_powder",
+    "minecraft:magma_cream",
+    "minecraft:spectral_arrow",
+    "minecraft:glow_item_frame",
+    "minecraft:nether_star",
+    "minecraft:experience_bottle",
+    "abyss_lost_ocean:jellyfish_gel",
+    "abyss_lost_ocean:angler_lure",
+    "abyss_lost_ocean:eel_photophore"
+  ]
+}

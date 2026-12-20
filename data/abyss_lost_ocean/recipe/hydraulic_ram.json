@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "F",
+    "P",
+    "G"
+  ],
+  "key": {
+    "F": "abyss_lost_ocean:brass_fitting",
+    "P": "#c:plates/steel",
+    "G": "abyss_lost_ocean:gasket"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:hydraulic_ram",
+    "count": 1
+  }
+}

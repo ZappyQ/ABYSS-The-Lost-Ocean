@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "abyss_lost_ocean:bronze_chestplate",
+    "abyss_lost_ocean:diving_jacket",
+    "abyss_lost_ocean:cast_iron_hard_torso",
+    "abyss_lost_ocean:bronze_hard_torso",
+    "abyss_lost_ocean:steel_chestplate"
+  ]
+}

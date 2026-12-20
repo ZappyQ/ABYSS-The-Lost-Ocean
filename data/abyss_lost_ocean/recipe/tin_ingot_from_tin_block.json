@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:storage_blocks/tin"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:tin_ingot",
+    "count": 9
+  },
+  "group": "tin_ingot"
+}

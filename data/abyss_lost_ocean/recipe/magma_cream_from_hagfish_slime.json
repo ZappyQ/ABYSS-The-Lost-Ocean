@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:blaze_powder",
+    "abyss_lost_ocean:hagfish_slime"
+  ],
+  "result": {
+    "id": "minecraft:magma_cream",
+    "count": 1
+  }
+}

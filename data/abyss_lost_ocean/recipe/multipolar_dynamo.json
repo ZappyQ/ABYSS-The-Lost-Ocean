@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FIF",
+    "CAB",
+    "FIF"
+  ],
+  "key": {
+    "F": "abyss_lost_ocean:field_magnet",
+    "I": "#c:ingots/cast_iron",
+    "C": "abyss_lost_ocean:commutator",
+    "A": "abyss_lost_ocean:drum_armature",
+    "B": "abyss_lost_ocean:carbon_brush"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:multipolar_dynamo",
+    "count": 1
+  }
+}

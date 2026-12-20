@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "M M",
+    "M M",
+    " P "
+  ],
+  "key": {
+    "M": "#c:ingots/manganese_steel",
+    "P": "#c:plates/steel"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:manganese_drill_bit",
+    "count": 1
+  }
+}

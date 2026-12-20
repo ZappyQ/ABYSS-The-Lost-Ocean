@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:glass_bulb",
+    "abyss_lost_ocean:carbon_filament",
+    "#c:wires/copper"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:unsealed_bulb",
+    "count": 1
+  }
+}

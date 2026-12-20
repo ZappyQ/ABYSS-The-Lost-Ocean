@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:coconut_half",
+    "abyss_lost_ocean:coconut_half",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:bottled_copra",
+    "count": 1
+  }
+}

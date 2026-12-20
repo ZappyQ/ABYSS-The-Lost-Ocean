@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S S",
+    " S "
+  ],
+  "key": {
+    "S": "#c:plates/titanium"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:titanium_hemisphere",
+    "count": 1
+  }
+}

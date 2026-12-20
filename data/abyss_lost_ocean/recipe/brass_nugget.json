@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:ingots/brass"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:brass_nugget",
+    "count": 9
+  }
+}

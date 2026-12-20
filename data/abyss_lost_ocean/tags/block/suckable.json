@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:sand",
+    "minecraft:gravel",
+    "abyss_lost_ocean:tin_gravel",
+    "abyss_lost_ocean:flint_pebbles",
+    "abyss_lost_ocean:loose_rocks",
+    "abyss_lost_ocean:manganese_nodules",
+    "abyss_lost_ocean:scallop_shell",
+    "abyss_lost_ocean:conch_shell",
+    "abyss_lost_ocean:cowrie_shell",
+    "abyss_lost_ocean:turban_shell",
+    "minecraft:sea_pickle"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "abyss_lost_ocean:polished_whale_bone",
+  "result": {
+    "id": "abyss_lost_ocean:polished_whale_bone_slab",
+    "count": 2
+  }
+}

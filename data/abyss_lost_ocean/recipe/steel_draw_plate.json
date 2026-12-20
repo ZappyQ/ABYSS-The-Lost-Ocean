@@ -1,0 +1,12 @@
+{
+  "type": "abyss_lost_ocean:forging",
+  "input": {
+    "in1": "abyss_lost_ocean:steel_billet"
+  },
+  "output": {
+    "out1": {
+      "id": "abyss_lost_ocean:steel_draw_plate",
+      "count": 1
+    }
+  }
+}

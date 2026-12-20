@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "C C",
+    " C "
+  ],
+  "key": {
+    "C": "#c:ingots/copper"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:copper_ring",
+    "count": 4
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    "PRP",
+    "PPP"
+  ],
+  "key": {
+    "P": "abyss_lost_ocean:pickled_steel_plate",
+    "R": "abyss_lost_ocean:red_lead_paint"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:primed_steel_plate",
+    "count": 8
+  }
+}

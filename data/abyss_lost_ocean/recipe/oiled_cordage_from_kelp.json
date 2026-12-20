@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:kelp_cordage",
+    "abyss_lost_ocean:kelp_cordage",
+    "abyss_lost_ocean:kelp_cordage",
+    "abyss_lost_ocean:kelp_cordage",
+    "#abyss_lost_ocean:oils"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:oiled_cordage",
+    "count": 2
+  },
+  "group": "oiled_cordage"
+}

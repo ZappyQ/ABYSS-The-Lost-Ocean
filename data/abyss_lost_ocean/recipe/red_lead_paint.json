@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:red_lead",
+    "abyss_lost_ocean:red_lead",
+    "#abyss_lost_ocean:oils"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:red_lead_paint",
+    "count": 1
+  }
+}

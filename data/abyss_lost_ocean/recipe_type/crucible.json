@@ -1,0 +1,27 @@
+{
+  "background": "abyss_lost_ocean:gui/recipe/crucible",
+  "input_slots": {
+    "in1": {
+      "x": 10,
+      "y": 10
+    },
+    "in2": {
+      "x": 46,
+      "y": 10
+    },
+    "in3": {
+      "x": 82,
+      "y": 10
+    },
+    "in4": {
+      "x": 118,
+      "y": 10
+    }
+  },
+  "output_slots": {
+    "out1": {
+      "x": 202,
+      "y": 10
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:manipulator_arm",
+    "abyss_lost_ocean:manganese_steel_jaws"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:manipulator_arm",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "manganese_jaws": true
+      }
+    }
+  }
+}

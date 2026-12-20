@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SWS",
+    " P ",
+    " C "
+  ],
+  "key": {
+    "S": "#c:ingots/steel",
+    "W": "#c:wires/copper",
+    "P": "abyss_lost_ocean:phenolic_resin",
+    "C": "abyss_lost_ocean:insulated_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:arc_welder",
+    "count": 1
+  }
+}

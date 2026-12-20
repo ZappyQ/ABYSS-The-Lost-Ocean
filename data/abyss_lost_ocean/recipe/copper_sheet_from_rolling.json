@@ -1,0 +1,12 @@
+{
+  "type": "abyss_lost_ocean:rolling",
+  "input": {
+    "in1": "#c:ingots/copper"
+  },
+  "output": {
+    "out1": {
+      "id": "abyss_lost_ocean:copper_sheet",
+      "count": 1
+    }
+  }
+}

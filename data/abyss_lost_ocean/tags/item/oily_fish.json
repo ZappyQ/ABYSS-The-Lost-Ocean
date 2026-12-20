@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:cod",
+    "minecraft:salmon",
+    "abyss_lost_ocean:raw_moray",
+    "abyss_lost_ocean:raw_barracuda"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:dusts/salt",
+    [
+      "minecraft:cod",
+      "minecraft:salmon",
+      "abyss_lost_ocean:raw_barracuda",
+      "abyss_lost_ocean:raw_stingray",
+      "abyss_lost_ocean:raw_shark"
+    ]
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:salted_fish",
+    "count": 2
+  }
+}

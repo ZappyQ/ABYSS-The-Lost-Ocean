@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "abyss_lost_ocean:rusted_hull_plate",
+    "abyss_lost_ocean:rusted_steel_beam",
+    "minecraft:iron_block",
+    "abyss_lost_ocean:steel_block"
+  ]
+}

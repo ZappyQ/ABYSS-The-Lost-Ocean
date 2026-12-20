@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "W#W",
+    "W#W"
+  ],
+  "key": {
+    "W": "abyss_lost_ocean:palm_planks",
+    "#": "minecraft:stick"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:palm_fence",
+    "count": 3
+  },
+  "group": "wooden_fence"
+}

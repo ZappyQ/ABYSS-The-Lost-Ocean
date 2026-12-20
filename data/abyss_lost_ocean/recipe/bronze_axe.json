@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "XX",
+    "X#",
+    " #"
+  ],
+  "key": {
+    "X": "#c:ingots/bronze",
+    "#": "minecraft:stick"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:bronze_axe",
+    "count": 1
+  }
+}

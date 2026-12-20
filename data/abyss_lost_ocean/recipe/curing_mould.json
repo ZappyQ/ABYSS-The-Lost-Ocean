@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "P P",
+    "PSP"
+  ],
+  "key": {
+    "P": "#c:plates/steel",
+    "S": "#c:ingots/steel"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:curing_mould",
+    "count": 1
+  }
+}

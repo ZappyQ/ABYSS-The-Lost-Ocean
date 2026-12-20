@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    " # ",
+    " # "
+  ],
+  "key": {
+    "X": "#c:ingots/steel",
+    "#": "minecraft:stick"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:steel_pickaxe",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FAF",
+    "BCB",
+    "WIW"
+  ],
+  "key": {
+    "F": "abyss_lost_ocean:field_magnet",
+    "A": "abyss_lost_ocean:armature_ring",
+    "B": "abyss_lost_ocean:carbon_brush",
+    "C": "abyss_lost_ocean:commutator",
+    "W": "#c:wires/copper",
+    "I": "#c:ingots/cast_iron"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:electric_motor",
+    "count": 1
+  }
+}

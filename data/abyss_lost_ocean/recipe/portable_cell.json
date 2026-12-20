@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LWL",
+    "RVR"
+  ],
+  "key": {
+    "L": "#c:plates/lead",
+    "W": "#c:wires/copper",
+    "R": "abyss_lost_ocean:phenolic_resin",
+    "V": "abyss_lost_ocean:oil_of_vitriol"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:portable_cell",
+    "count": 1
+  }
+}

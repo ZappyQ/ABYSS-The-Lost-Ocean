@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GFM",
+    "P P",
+    " P "
+  ],
+  "key": {
+    "G": "abyss_lost_ocean:gasket",
+    "F": "#abyss_lost_ocean:fittings",
+    "M": "abyss_lost_ocean:pressure_gauge",
+    "P": "abyss_lost_ocean:cast_iron_hull_plate"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:cast_iron_air_tank",
+    "count": 1
+  },
+  "group": "air_tank"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "# #",
+    "###"
+  ],
+  "key": {
+    "#": "abyss_lost_ocean:palm_planks"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:palm_boat",
+    "count": 1
+  },
+  "group": "boat"
+}

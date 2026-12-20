@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TAT",
+    "BKB",
+    "MCB"
+  ],
+  "key": {
+    "T": "#c:plates/titanium",
+    "A": "abyss_lost_ocean:acrylic_viewport",
+    "B": "abyss_lost_ocean:glass_bulb",
+    "K": "abyss_lost_ocean:cobalt_sulfate",
+    "M": "abyss_lost_ocean:electric_motor",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:colour_pan_camera",
+    "count": 1
+  }
+}

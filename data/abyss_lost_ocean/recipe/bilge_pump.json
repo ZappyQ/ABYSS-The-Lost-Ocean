@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:electric_motor",
+    "abyss_lost_ocean:brass_fitting",
+    "abyss_lost_ocean:brass_fitting",
+    "abyss_lost_ocean:gasket",
+    "abyss_lost_ocean:submarine_cable"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:bilge_pump",
+    "count": 1
+  }
+}

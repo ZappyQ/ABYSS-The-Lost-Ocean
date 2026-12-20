@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#abyss_lost_ocean:fittings",
+    "abyss_lost_ocean:thick_glass_pane",
+    "abyss_lost_ocean:copper_ring"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:pressure_gauge",
+    "count": 1
+  }
+}

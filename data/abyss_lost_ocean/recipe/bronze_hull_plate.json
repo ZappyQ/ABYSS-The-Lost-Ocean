@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "abyss_lost_ocean:plate_mould",
+    "#c:ingots/bronze",
+    "#c:ingots/bronze",
+    "#c:ingots/bronze"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:bronze_hull_plate",
+    "count": 1
+  }
+}

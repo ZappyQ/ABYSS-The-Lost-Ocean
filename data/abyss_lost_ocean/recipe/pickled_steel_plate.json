@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:plates/steel",
+    "#c:plates/steel",
+    "#c:plates/steel",
+    "#c:plates/steel",
+    "abyss_lost_ocean:oil_of_vitriol"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:pickled_steel_plate",
+    "count": 4
+  }
+}

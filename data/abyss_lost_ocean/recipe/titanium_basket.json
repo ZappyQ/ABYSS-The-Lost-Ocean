@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "B B",
+    "BRB",
+    "TTT"
+  ],
+  "key": {
+    "B": "minecraft:iron_bars",
+    "R": "abyss_lost_ocean:steel_ring",
+    "T": "#c:plates/titanium"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:titanium_basket",
+    "count": 1
+  }
+}

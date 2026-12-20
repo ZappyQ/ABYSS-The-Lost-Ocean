@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S S",
+    "S S",
+    " P "
+  ],
+  "key": {
+    "S": "#c:ingots/steel",
+    "P": "#c:plates/steel"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:steel_drill_bit",
+    "count": 1
+  }
+}

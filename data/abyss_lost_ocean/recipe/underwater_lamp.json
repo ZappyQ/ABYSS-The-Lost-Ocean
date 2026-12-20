@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ITI",
+    "GLG",
+    "ICI"
+  ],
+  "key": {
+    "I": "#c:ingots/cast_iron",
+    "T": "abyss_lost_ocean:thick_glass",
+    "G": "abyss_lost_ocean:gasket",
+    "L": "abyss_lost_ocean:light_bulb",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:underwater_lamp",
+    "count": 1
+  }
+}

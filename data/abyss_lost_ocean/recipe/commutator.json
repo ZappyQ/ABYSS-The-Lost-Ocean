@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:plates/copper",
+    "#c:plates/copper",
+    "abyss_lost_ocean:pitch",
+    "abyss_lost_ocean:steel_ring"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:commutator",
+    "count": 1
+  }
+}

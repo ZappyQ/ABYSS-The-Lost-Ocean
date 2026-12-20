@@ -1,0 +1,24 @@
+{
+  "type": "abyss_lost_ocean:leaching",
+  "input": {
+    "in1": {
+      "id": "abyss_lost_ocean:manganese_nodule",
+      "count": 4
+    },
+    "in2": "abyss_lost_ocean:oil_of_vitriol"
+  },
+  "output": {
+    "out1": {
+      "id": "abyss_lost_ocean:nickel_sulfate",
+      "count": 2
+    },
+    "out2": {
+      "id": "abyss_lost_ocean:manganese_dioxide",
+      "count": 3
+    },
+    "out3": {
+      "id": "abyss_lost_ocean:cobalt_sulfate",
+      "count": 1
+    }
+  }
+}

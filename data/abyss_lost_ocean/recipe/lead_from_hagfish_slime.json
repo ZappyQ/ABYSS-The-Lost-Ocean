@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "~~ ",
+    "~S ",
+    "  ~"
+  ],
+  "key": {
+    "~": "minecraft:string",
+    "S": "abyss_lost_ocean:hagfish_slime"
+  },
+  "result": {
+    "id": "minecraft:lead",
+    "count": 2
+  }
+}

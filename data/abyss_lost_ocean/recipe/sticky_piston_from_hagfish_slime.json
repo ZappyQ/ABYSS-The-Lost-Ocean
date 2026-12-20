@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "S",
+    "P"
+  ],
+  "key": {
+    "S": "abyss_lost_ocean:hagfish_slime",
+    "P": "minecraft:piston"
+  },
+  "result": {
+    "id": "minecraft:sticky_piston",
+    "count": 1
+  }
+}

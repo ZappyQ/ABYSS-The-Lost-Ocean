@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GFM",
+    "S S",
+    "SSS"
+  ],
+  "key": {
+    "G": "abyss_lost_ocean:gasket",
+    "F": "#abyss_lost_ocean:fittings",
+    "M": "abyss_lost_ocean:pressure_gauge",
+    "S": "#c:plates/stainless_steel"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:stainless_air_tank",
+    "count": 1
+  },
+  "group": "air_tank"
+}

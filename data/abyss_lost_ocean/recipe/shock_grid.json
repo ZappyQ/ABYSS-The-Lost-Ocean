@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SGS",
+    "WCW",
+    "SGS"
+  ],
+  "key": {
+    "S": "#c:ingots/stainless_steel",
+    "G": "abyss_lost_ocean:gasket",
+    "W": "#c:wires/copper",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:shock_grid",
+    "count": 1
+  }
+}

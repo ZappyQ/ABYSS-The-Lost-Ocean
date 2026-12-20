@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GAG",
+    "WVW",
+    "TCT"
+  ],
+  "key": {
+    "G": "abyss_lost_ocean:gasket",
+    "A": "abyss_lost_ocean:acrylic_viewport",
+    "W": "#c:wires/copper",
+    "V": "abyss_lost_ocean:glass_bulb",
+    "T": "#c:plates/titanium",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:sail_strobe",
+    "count": 1
+  }
+}

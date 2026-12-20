@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:clay_ball",
+    "minecraft:clay_ball",
+    "minecraft:brick",
+    "#minecraft:sand"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:fire_clay",
+    "count": 4
+  }
+}

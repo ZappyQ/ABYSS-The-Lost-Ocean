@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PGP",
+    "MWM",
+    "PCP"
+  ],
+  "key": {
+    "P": "#c:plates/steel",
+    "G": "abyss_lost_ocean:gasket",
+    "M": "abyss_lost_ocean:field_magnet",
+    "W": "#c:wires/copper",
+    "C": "minecraft:iron_chain"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:wave_buoy",
+    "count": 1
+  }
+}

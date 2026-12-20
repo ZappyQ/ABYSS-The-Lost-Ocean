@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "abyss_lost_ocean:sphalerite_ore",
+    "abyss_lost_ocean:tin_block",
+    "abyss_lost_ocean:zinc_block",
+    "abyss_lost_ocean:bronze_block",
+    "abyss_lost_ocean:brass_block",
+    "abyss_lost_ocean:cast_iron_block",
+    "abyss_lost_ocean:galena_ore",
+    "abyss_lost_ocean:lead_block",
+    "abyss_lost_ocean:smith_anvil",
+    "abyss_lost_ocean:copper_retort",
+    "abyss_lost_ocean:peridotite",
+    "abyss_lost_ocean:serpentinite",
+    "abyss_lost_ocean:rusted_hull_plate",
+    "abyss_lost_ocean:rusted_steel_beam",
+    "abyss_lost_ocean:sunken_cannon",
+    "abyss_lost_ocean:bronze_propeller"
+  ]
+}

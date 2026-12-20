@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "abyss_lost_ocean:fire_clay",
+  "result": {
+    "id": "abyss_lost_ocean:fire_brick",
+    "count": 1
+  },
+  "experience": 0.3,
+  "cookingtime": 200
+}

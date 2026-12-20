@@ -1,0 +1,12 @@
+{
+  "type": "abyss_lost_ocean:arc_furnace",
+  "input": {
+    "in1": "abyss_lost_ocean:titanium_sponge"
+  },
+  "output": {
+    "out1": {
+      "id": "abyss_lost_ocean:titanium_ingot",
+      "count": 1
+    }
+  }
+}

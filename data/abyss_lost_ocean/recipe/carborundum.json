@@ -1,0 +1,20 @@
+{
+  "type": "abyss_lost_ocean:arc_furnace",
+  "input": {
+    "in1": {
+      "id": "abyss_lost_ocean:quartz_crystal",
+      "count": 2
+    },
+    "in2": {
+      "id": "abyss_lost_ocean:petroleum_coke",
+      "count": 2
+    },
+    "in3": "#c:dusts/salt"
+  },
+  "output": {
+    "out1": {
+      "id": "abyss_lost_ocean:carborundum",
+      "count": 2
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "R",
+    "G"
+  ],
+  "key": {
+    "R": "abyss_lost_ocean:gasket",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:sample_jar",
+    "count": 2
+  }
+}

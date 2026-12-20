@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WWW",
+    "TTT"
+  ],
+  "key": {
+    "W": "#c:ingots/wrought_iron",
+    "T": "abyss_lost_ocean:tarred_cordage"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:steam_pipe",
+    "count": 6
+  }
+}

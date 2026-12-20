@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FJF",
+    "GBG",
+    "TCT"
+  ],
+  "key": {
+    "F": "abyss_lost_ocean:brass_fitting",
+    "J": "abyss_lost_ocean:sample_jar",
+    "G": "abyss_lost_ocean:gasket",
+    "B": "abyss_lost_ocean:bilge_pump",
+    "T": "#c:plates/titanium",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:carousel_sampler",
+    "count": 1
+  }
+}

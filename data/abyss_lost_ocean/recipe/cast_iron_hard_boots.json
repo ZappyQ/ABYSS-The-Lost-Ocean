@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "G G",
+    "PBP"
+  ],
+  "key": {
+    "P": "abyss_lost_ocean:cast_iron_hull_plate",
+    "G": "abyss_lost_ocean:gasket",
+    "B": "#c:storage_blocks/cast_iron"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:cast_iron_hard_boots",
+    "count": 1
+  },
+  "group": "hard_boots"
+}

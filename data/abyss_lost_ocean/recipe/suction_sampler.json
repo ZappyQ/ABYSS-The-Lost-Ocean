@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "GBG",
+    "PCP"
+  ],
+  "key": {
+    "F": "abyss_lost_ocean:brass_fitting",
+    "G": "abyss_lost_ocean:gasket",
+    "B": "abyss_lost_ocean:bilge_pump",
+    "P": "#c:plates/steel",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:suction_sampler",
+    "count": 1
+  }
+}

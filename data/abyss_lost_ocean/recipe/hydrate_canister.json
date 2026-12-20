@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SMS",
+    "S S",
+    "SFS"
+  ],
+  "key": {
+    "S": "#c:plates/stainless_steel",
+    "M": "abyss_lost_ocean:pressure_gauge",
+    "F": "#abyss_lost_ocean:fittings"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:hydrate_canister",
+    "count": 1
+  }
+}

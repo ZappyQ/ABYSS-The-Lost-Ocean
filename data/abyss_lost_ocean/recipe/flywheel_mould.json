@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "abyss_lost_ocean:unfired_flywheel_mould",
+  "result": {
+    "id": "abyss_lost_ocean:flywheel_mould",
+    "count": 1
+  },
+  "experience": 0.1,
+  "cookingtime": 200
+}

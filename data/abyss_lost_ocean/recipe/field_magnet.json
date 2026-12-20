@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WIW",
+    "WIW",
+    "WIW"
+  ],
+  "key": {
+    "W": "#c:wires/copper",
+    "I": "#c:ingots/wrought_iron"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:field_magnet",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BGB",
+    "WMW",
+    "PPP"
+  ],
+  "key": {
+    "B": "#c:ingots/brass",
+    "G": "minecraft:glass_pane",
+    "W": "#c:wires/copper",
+    "M": "abyss_lost_ocean:magnetite",
+    "P": "abyss_lost_ocean:palm_slab"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:galvanometer",
+    "count": 1
+  }
+}

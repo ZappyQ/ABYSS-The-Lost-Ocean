@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:storage_blocks/brass"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:brass_ingot",
+    "count": 9
+  },
+  "group": "brass_ingot"
+}

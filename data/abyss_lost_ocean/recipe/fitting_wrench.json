@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S S",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "S": "#c:ingots/steel"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:fitting_wrench",
+    "count": 1
+  }
+}

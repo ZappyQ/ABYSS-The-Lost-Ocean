@@ -1,0 +1,16 @@
+{
+  "type": "abyss_lost_ocean:crucible",
+  "input": {
+    "in1": {
+      "id": "#c:ingots/iron",
+      "count": 3
+    },
+    "in2": "minecraft:charcoal"
+  },
+  "output": {
+    "out1": {
+      "id": "abyss_lost_ocean:cast_iron_ingot",
+      "count": 3
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": "abyss_lost_ocean:raw_conger",
+  "result": {
+    "id": "abyss_lost_ocean:cooked_conger",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

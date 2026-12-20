@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "GGG",
+    "GGG"
+  ],
+  "key": {
+    "G": "abyss_lost_ocean:thick_glass"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:thick_glass_pane",
+    "count": 16
+  }
+}

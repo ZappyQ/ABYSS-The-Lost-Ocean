@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:wires/copper",
+    "#c:wires/copper",
+    "abyss_lost_ocean:tarred_cordage",
+    "abyss_lost_ocean:pitch"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:insulated_cable",
+    "count": 4
+  }
+}

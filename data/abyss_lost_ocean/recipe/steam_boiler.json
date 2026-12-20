@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PGP",
+    "PRP",
+    "BIB"
+  ],
+  "key": {
+    "P": "#c:plates/steel",
+    "G": "abyss_lost_ocean:pressure_gauge",
+    "R": "abyss_lost_ocean:steel_rivet",
+    "B": "abyss_lost_ocean:fire_bricks",
+    "I": "minecraft:iron_bars"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:steam_boiler",
+    "count": 1
+  }
+}

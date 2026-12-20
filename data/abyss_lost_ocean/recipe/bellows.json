@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PP ",
+    "SSF",
+    "PP "
+  ],
+  "key": {
+    "P": "abyss_lost_ocean:palm_planks",
+    "S": "abyss_lost_ocean:shark_skin",
+    "F": "#abyss_lost_ocean:fittings"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:bellows",
+    "count": 1
+  }
+}

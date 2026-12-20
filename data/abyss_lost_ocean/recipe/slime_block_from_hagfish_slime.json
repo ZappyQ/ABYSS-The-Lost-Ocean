@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "SSS",
+    "SSS",
+    "SSS"
+  ],
+  "key": {
+    "S": "abyss_lost_ocean:hagfish_slime"
+  },
+  "result": {
+    "id": "minecraft:slime_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SFM",
+    "GPG",
+    "WWW"
+  ],
+  "key": {
+    "S": "abyss_lost_ocean:shark_skin",
+    "F": "#abyss_lost_ocean:fittings",
+    "M": "abyss_lost_ocean:pressure_gauge",
+    "G": "abyss_lost_ocean:gasket",
+    "P": "#abyss_lost_ocean:hull_plates",
+    "W": "#minecraft:planks"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:air_pump",
+    "count": 1
+  }
+}

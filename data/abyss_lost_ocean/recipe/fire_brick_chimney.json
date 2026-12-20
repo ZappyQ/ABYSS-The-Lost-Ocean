@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B B",
+    "B B",
+    "B B"
+  ],
+  "key": {
+    "B": "abyss_lost_ocean:fire_brick"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:fire_brick_chimney",
+    "count": 3
+  }
+}

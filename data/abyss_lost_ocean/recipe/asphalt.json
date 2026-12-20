@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "abyss_lost_ocean:pitch",
+    "minecraft:gravel",
+    "minecraft:gravel",
+    "minecraft:gravel",
+    "#minecraft:sand"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:asphalt",
+    "count": 4
+  }
+}

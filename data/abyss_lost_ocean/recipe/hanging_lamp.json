@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "ILI"
+  ],
+  "key": {
+    "C": "minecraft:iron_chain",
+    "I": "#c:ingots/iron",
+    "L": "abyss_lost_ocean:light_bulb"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:hanging_lamp",
+    "count": 1
+  }
+}

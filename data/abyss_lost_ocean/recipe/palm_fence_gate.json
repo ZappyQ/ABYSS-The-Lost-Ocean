@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "#W#",
+    "#W#"
+  ],
+  "key": {
+    "W": "abyss_lost_ocean:palm_planks",
+    "#": "minecraft:stick"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:palm_fence_gate",
+    "count": 1
+  },
+  "group": "wooden_fence_gate"
+}

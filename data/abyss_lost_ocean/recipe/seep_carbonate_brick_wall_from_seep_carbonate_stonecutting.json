@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "abyss_lost_ocean:seep_carbonate",
+  "result": {
+    "id": "abyss_lost_ocean:seep_carbonate_brick_wall",
+    "count": 1
+  }
+}

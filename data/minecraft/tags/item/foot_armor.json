@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "abyss_lost_ocean:bronze_boots",
+    "abyss_lost_ocean:diving_boots",
+    "abyss_lost_ocean:cast_iron_hard_boots",
+    "abyss_lost_ocean:bronze_hard_boots",
+    "abyss_lost_ocean:steel_boots"
+  ]
+}

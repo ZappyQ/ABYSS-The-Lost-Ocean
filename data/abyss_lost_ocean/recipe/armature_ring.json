@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WIW",
+    "I I",
+    "WIW"
+  ],
+  "key": {
+    "W": "#c:wires/copper",
+    "I": "#c:ingots/wrought_iron"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:armature_ring",
+    "count": 1
+  }
+}

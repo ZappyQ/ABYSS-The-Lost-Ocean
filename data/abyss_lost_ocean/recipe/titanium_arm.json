@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TRT",
+    "RMR",
+    "ICI"
+  ],
+  "key": {
+    "T": "#c:plates/titanium",
+    "R": "abyss_lost_ocean:hydraulic_ram",
+    "M": "abyss_lost_ocean:electric_motor",
+    "I": "#c:ingots/titanium",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:titanium_arm",
+    "count": 1
+  }
+}

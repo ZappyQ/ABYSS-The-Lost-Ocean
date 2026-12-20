@@ -1,0 +1,12 @@
+{
+  "type": "abyss_lost_ocean:crucible",
+  "input": {
+    "in1": "minecraft:glass"
+  },
+  "output": {
+    "out1": {
+      "id": "abyss_lost_ocean:glass_bulb",
+      "count": 2
+    }
+  }
+}

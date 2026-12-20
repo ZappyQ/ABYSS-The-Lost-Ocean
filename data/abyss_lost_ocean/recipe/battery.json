@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "W W",
+    "LVL",
+    "LBL"
+  ],
+  "key": {
+    "W": "#c:wires/copper",
+    "L": "#c:plates/lead",
+    "V": "abyss_lost_ocean:oil_of_vitriol",
+    "B": "abyss_lost_ocean:bakelite_block"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:battery",
+    "count": 1
+  }
+}

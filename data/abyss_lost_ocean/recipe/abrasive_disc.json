@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "CGC",
+    " R "
+  ],
+  "key": {
+    "C": "abyss_lost_ocean:carborundum",
+    "G": "abyss_lost_ocean:copper_gauze",
+    "R": "abyss_lost_ocean:phenolic_resin"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:abrasive_disc",
+    "count": 1
+  }
+}

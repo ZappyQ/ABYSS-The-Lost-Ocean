@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:wood_vinegar",
+    "abyss_lost_ocean:wood_vinegar",
+    "abyss_lost_ocean:quicklime"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:calcium_acetate",
+    "count": 2
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "abyss_lost_ocean:shell_knife",
+    "abyss_lost_ocean:flint_knife",
+    "abyss_lost_ocean:bronze_knife",
+    "abyss_lost_ocean:steel_knife",
+    "abyss_lost_ocean:stainless_knife"
+  ]
+}

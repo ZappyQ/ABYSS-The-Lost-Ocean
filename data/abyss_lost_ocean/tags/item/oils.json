@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "abyss_lost_ocean:shark_liver_oil",
+    "abyss_lost_ocean:coconut_oil",
+    "abyss_lost_ocean:fish_oil",
+    "abyss_lost_ocean:whale_oil"
+  ]
+}

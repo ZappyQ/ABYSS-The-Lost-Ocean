@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:plates/steel",
+    "#c:plates/steel",
+    "abyss_lost_ocean:quartz_plate",
+    "abyss_lost_ocean:quartz_plate",
+    "abyss_lost_ocean:quartz_plate",
+    "abyss_lost_ocean:quartz_plate",
+    "abyss_lost_ocean:phenolic_resin",
+    "#c:ingots/copper"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:langevin_transducer",
+    "count": 1
+  }
+}

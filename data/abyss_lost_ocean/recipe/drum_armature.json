@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WWW",
+    "WSW",
+    "WWW"
+  ],
+  "key": {
+    "W": "#c:wires/copper",
+    "S": "#c:ingots/steel"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:drum_armature",
+    "count": 1
+  }
+}

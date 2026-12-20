@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": "#c:ingots/steel"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:steel_leggings",
+    "count": 1
+  }
+}

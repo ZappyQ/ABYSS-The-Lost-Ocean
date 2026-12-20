@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "B B",
+    "BIB"
+  ],
+  "key": {
+    "B": "abyss_lost_ocean:fire_brick",
+    "I": "minecraft:iron_bars"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:distilling_firebox",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:steel_drill_bit",
+    "#c:gems/diamond",
+    "#c:gems/diamond",
+    "#c:ingots/bronze"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:diamond_drill_bit",
+    "count": 1
+  }
+}

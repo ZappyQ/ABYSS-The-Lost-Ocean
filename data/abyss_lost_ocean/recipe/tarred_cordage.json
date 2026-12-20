@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:palm_cordage",
+    "abyss_lost_ocean:palm_cordage",
+    "abyss_lost_ocean:palm_cordage",
+    "abyss_lost_ocean:palm_cordage",
+    "abyss_lost_ocean:wood_tar"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:tarred_cordage",
+    "count": 4
+  }
+}

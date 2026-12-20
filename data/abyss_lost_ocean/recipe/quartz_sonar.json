@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    "WTW",
+    "GCG"
+  ],
+  "key": {
+    "P": "#c:plates/steel",
+    "W": "#c:wires/copper",
+    "T": "abyss_lost_ocean:langevin_transducer",
+    "G": "abyss_lost_ocean:glass_bulb",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:quartz_sonar",
+    "count": 1
+  }
+}

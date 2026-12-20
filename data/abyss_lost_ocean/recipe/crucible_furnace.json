@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "B#B",
+    "BBB"
+  ],
+  "key": {
+    "B": "abyss_lost_ocean:fire_brick",
+    "#": "#c:ingots/cast_iron"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:crucible_furnace",
+    "count": 1
+  }
+}

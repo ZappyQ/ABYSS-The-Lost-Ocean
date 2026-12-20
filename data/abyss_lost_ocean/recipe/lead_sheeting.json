@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "#c:plates/lead",
+    "#c:plates/lead",
+    "#minecraft:planks"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:lead_sheeting",
+    "count": 2
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " PB",
+    "WWW",
+    "S S"
+  ],
+  "key": {
+    "P": "minecraft:paper",
+    "B": "#c:ingots/brass",
+    "W": "abyss_lost_ocean:palm_slab",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:drafting_table",
+    "count": 1
+  }
+}

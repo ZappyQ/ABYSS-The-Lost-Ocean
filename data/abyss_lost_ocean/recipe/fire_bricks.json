@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "abyss_lost_ocean:fire_brick"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:fire_bricks",
+    "count": 1
+  }
+}

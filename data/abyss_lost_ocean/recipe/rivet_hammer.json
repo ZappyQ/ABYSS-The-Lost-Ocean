@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    " H ",
+    " L "
+  ],
+  "key": {
+    "S": "#c:ingots/steel",
+    "H": "minecraft:stick",
+    "L": "minecraft:leather"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:rivet_hammer",
+    "count": 1
+  }
+}

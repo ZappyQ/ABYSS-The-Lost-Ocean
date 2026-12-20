@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:lead_sheeting",
+    "#c:ingots/lead"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:acid_tap",
+    "count": 1
+  }
+}

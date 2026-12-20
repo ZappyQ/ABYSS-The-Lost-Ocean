@@ -1,0 +1,16 @@
+{
+  "type": "abyss_lost_ocean:arc_furnace",
+  "input": {
+    "in1": {
+      "id": "abyss_lost_ocean:scrap_steel",
+      "count": 4
+    },
+    "in2": "abyss_lost_ocean:quicklime"
+  },
+  "output": {
+    "out1": {
+      "id": "abyss_lost_ocean:steel_ingot",
+      "count": 3
+    }
+  }
+}

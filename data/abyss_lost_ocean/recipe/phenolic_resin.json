@@ -1,0 +1,20 @@
+{
+  "type": "abyss_lost_ocean:leaching",
+  "input": {
+    "in1": {
+      "id": "abyss_lost_ocean:carbolic_acid",
+      "count": 2
+    },
+    "in2": {
+      "id": "abyss_lost_ocean:formalin",
+      "count": 2
+    },
+    "in3": "abyss_lost_ocean:oil_of_vitriol"
+  },
+  "output": {
+    "out1": {
+      "id": "abyss_lost_ocean:phenolic_resin",
+      "count": 4
+    }
+  }
+}

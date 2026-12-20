@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:storage_blocks/zinc"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:zinc_ingot",
+    "count": 9
+  },
+  "group": "zinc_ingot"
+}

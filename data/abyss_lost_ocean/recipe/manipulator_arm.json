@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PRP",
+    "RMR",
+    "SCS"
+  ],
+  "key": {
+    "P": "#c:plates/steel",
+    "R": "abyss_lost_ocean:hydraulic_ram",
+    "M": "abyss_lost_ocean:electric_motor",
+    "S": "#c:ingots/steel",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:manipulator_arm",
+    "count": 1
+  }
+}

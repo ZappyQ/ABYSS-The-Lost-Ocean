@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CFC",
+    "C C",
+    "CCC"
+  ],
+  "key": {
+    "C": "#c:ingots/copper",
+    "F": "#abyss_lost_ocean:fittings"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:copper_retort",
+    "count": 1
+  }
+}

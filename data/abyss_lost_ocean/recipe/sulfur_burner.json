@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BLB",
+    "B B",
+    "BIB"
+  ],
+  "key": {
+    "B": "abyss_lost_ocean:fire_brick",
+    "L": "#c:plates/lead",
+    "I": "minecraft:iron_bars"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:sulfur_burner",
+    "count": 1
+  }
+}

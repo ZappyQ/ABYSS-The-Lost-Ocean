@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:brass_fitting",
+    "#c:ingots/brass",
+    "#c:ingots/brass"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:steam_whistle",
+    "count": 1
+  }
+}

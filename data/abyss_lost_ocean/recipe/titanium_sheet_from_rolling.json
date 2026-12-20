@@ -1,0 +1,12 @@
+{
+  "type": "abyss_lost_ocean:rolling",
+  "input": {
+    "in1": "#c:ingots/titanium"
+  },
+  "output": {
+    "out1": {
+      "id": "abyss_lost_ocean:titanium_sheet",
+      "count": 1
+    }
+  }
+}

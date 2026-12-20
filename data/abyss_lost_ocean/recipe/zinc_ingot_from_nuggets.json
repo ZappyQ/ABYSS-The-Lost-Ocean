@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "#c:nuggets/zinc"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:zinc_ingot",
+    "count": 1
+  },
+  "group": "zinc_ingot"
+}

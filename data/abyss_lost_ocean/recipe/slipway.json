@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:palm_log",
+    "abyss_lost_ocean:palm_log",
+    "abyss_lost_ocean:palm_log",
+    "#c:plates/steel",
+    "abyss_lost_ocean:steel_rivet"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:slipway",
+    "count": 6
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "abyss_lost_ocean:shark_liver",
+    "minecraft:glass_bottle"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:bottled_shark_liver",
+    "count": 1
+  }
+}

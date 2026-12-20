@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:ingots/copper",
+    "#c:ingots/copper",
+    "#c:ingots/copper",
+    "#c:ingots/zinc",
+    "minecraft:charcoal"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:brass_blend",
+    "count": 4
+  }
+}

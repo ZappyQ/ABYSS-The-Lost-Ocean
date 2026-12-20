@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GFM",
+    "C C",
+    "CCC"
+  ],
+  "key": {
+    "G": "abyss_lost_ocean:gasket",
+    "F": "#abyss_lost_ocean:fittings",
+    "M": "abyss_lost_ocean:pressure_gauge",
+    "C": "#c:ingots/copper"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:copper_air_tank",
+    "count": 1
+  },
+  "group": "air_tank"
+}

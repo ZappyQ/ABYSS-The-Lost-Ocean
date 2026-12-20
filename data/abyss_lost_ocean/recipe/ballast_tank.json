@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PFP",
+    "P P",
+    "PGP"
+  ],
+  "key": {
+    "P": "#c:plates/steel",
+    "F": "abyss_lost_ocean:brass_fitting",
+    "G": "abyss_lost_ocean:gasket"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:ballast_tank",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    " X "
+  ],
+  "key": {
+    "#": "abyss_lost_ocean:palm_planks",
+    "X": "minecraft:stick"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:palm_sign",
+    "count": 3
+  },
+  "group": "wooden_sign"
+}

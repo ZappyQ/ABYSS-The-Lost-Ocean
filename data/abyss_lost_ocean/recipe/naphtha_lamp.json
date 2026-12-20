@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " B ",
+    "GNG",
+    " B "
+  ],
+  "key": {
+    "B": "#c:ingots/brass",
+    "G": "minecraft:glass_pane",
+    "N": "abyss_lost_ocean:naphtha"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:naphtha_lamp",
+    "count": 1
+  }
+}

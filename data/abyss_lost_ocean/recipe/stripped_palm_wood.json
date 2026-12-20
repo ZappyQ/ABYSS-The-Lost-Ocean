@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "abyss_lost_ocean:stripped_palm_log"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:stripped_palm_wood",
+    "count": 3
+  },
+  "group": "bark"
+}

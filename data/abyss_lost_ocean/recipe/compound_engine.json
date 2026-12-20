@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SCS",
+    "BEB"
+  ],
+  "key": {
+    "S": "#c:plates/steel",
+    "C": "abyss_lost_ocean:cast_iron_cylinder",
+    "B": "abyss_lost_ocean:brass_fitting",
+    "E": "abyss_lost_ocean:steam_engine"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:compound_engine",
+    "count": 1
+  }
+}

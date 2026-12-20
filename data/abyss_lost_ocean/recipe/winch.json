@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SCS",
+    "GMG",
+    "III"
+  ],
+  "key": {
+    "S": "#c:plates/steel",
+    "C": "minecraft:iron_chain",
+    "G": "abyss_lost_ocean:brass_fitting",
+    "M": "abyss_lost_ocean:electric_motor",
+    "I": "#c:ingots/cast_iron"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:winch",
+    "count": 1
+  }
+}

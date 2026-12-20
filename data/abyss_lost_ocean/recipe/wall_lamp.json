@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " B ",
+    "GLG"
+  ],
+  "key": {
+    "B": "#c:ingots/brass",
+    "G": "minecraft:glass_pane",
+    "L": "abyss_lost_ocean:light_bulb"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:wall_lamp",
+    "count": 1
+  }
+}

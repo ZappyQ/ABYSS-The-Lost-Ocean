@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "#c:nuggets/bronze"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:bronze_ingot",
+    "count": 1
+  },
+  "group": "bronze_ingot"
+}

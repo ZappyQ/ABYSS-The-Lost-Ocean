@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "CTC",
+    "CCC"
+  ],
+  "key": {
+    "C": "abyss_lost_ocean:palm_cordage",
+    "T": "abyss_lost_ocean:wood_tar"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:sailcloth",
+    "count": 3
+  }
+}

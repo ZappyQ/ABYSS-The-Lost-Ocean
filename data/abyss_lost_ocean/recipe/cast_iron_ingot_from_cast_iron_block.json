@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:storage_blocks/cast_iron"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:cast_iron_ingot",
+    "count": 9
+  },
+  "group": "cast_iron_ingot"
+}

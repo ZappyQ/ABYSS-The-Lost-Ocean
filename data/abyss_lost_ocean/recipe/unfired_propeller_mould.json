@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "F F",
+    " F ",
+    "F F"
+  ],
+  "key": {
+    "F": "abyss_lost_ocean:fire_clay"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:unfired_propeller_mould",
+    "count": 1
+  }
+}

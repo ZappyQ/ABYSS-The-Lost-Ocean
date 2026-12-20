@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "abyss_lost_ocean:propeller_mould",
+    "#c:ingots/brass",
+    "#c:ingots/brass",
+    "#c:ingots/brass",
+    "#c:ingots/brass"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:brass_propeller",
+    "count": 1
+  }
+}

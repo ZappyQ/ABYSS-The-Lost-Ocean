@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "abyss_lost_ocean:scallop_shell",
+    "minecraft:stick",
+    "abyss_lost_ocean:palm_fiber"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:shell_knife",
+    "count": 1
+  }
+}

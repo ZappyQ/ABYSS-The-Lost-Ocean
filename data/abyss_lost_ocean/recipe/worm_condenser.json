@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PCP",
+    "PCP",
+    "PPP"
+  ],
+  "key": {
+    "P": "abyss_lost_ocean:palm_planks",
+    "C": "#c:ingots/copper"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:worm_condenser",
+    "count": 1
+  }
+}

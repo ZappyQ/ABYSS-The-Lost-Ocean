@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CIS",
+    "PPP",
+    "P P"
+  ],
+  "key": {
+    "C": "minecraft:iron_chain",
+    "I": "#c:ingots/cast_iron",
+    "S": "#c:ingots/steel",
+    "P": "abyss_lost_ocean:palm_planks"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:wire_drawing_bench",
+    "count": 1
+  }
+}

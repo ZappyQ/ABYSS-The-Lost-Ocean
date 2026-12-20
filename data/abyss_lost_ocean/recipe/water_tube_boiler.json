@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PGP",
+    "TTT",
+    "BIB"
+  ],
+  "key": {
+    "P": "#c:plates/steel",
+    "G": "abyss_lost_ocean:pressure_gauge",
+    "T": "abyss_lost_ocean:boiler_tube",
+    "B": "abyss_lost_ocean:fire_bricks",
+    "I": "minecraft:iron_bars"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:water_tube_boiler",
+    "count": 1
+  }
+}

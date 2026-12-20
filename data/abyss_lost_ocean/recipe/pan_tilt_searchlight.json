@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TAT",
+    "SLS",
+    "MCM"
+  ],
+  "key": {
+    "T": "#c:plates/titanium",
+    "A": "abyss_lost_ocean:acrylic_viewport",
+    "S": "#c:plates/stainless_steel",
+    "L": "abyss_lost_ocean:light_bulb",
+    "M": "abyss_lost_ocean:electric_motor",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:pan_tilt_searchlight",
+    "count": 1
+  }
+}

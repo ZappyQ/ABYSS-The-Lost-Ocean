@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": "abyss_lost_ocean:glass_charge",
+  "result": {
+    "id": "abyss_lost_ocean:thick_glass",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 100
+}

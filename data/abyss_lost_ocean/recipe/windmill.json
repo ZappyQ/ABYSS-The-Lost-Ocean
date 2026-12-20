@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PIP",
+    "BSB",
+    "PPP"
+  ],
+  "key": {
+    "P": "abyss_lost_ocean:palm_planks",
+    "I": "#c:ingots/cast_iron",
+    "B": "abyss_lost_ocean:bronze_fitting",
+    "S": "abyss_lost_ocean:line_shaft"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:windmill",
+    "count": 1
+  }
+}

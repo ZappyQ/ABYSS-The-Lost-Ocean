@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ISI",
+    "ISI",
+    "BFB"
+  ],
+  "key": {
+    "I": "#c:ingots/cast_iron",
+    "S": "#c:ingots/steel",
+    "B": "#c:storage_blocks/cast_iron",
+    "F": "abyss_lost_ocean:brass_fitting"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:rolling_mill",
+    "count": 1
+  }
+}

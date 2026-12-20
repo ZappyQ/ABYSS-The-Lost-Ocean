@@ -1,0 +1,32 @@
+{
+  "how_to.mdx": "How to Use This Guide",
+  "progress.mdx": "What Next?",
+  "castaway.mdx": "Castaway: the First Days",
+  "ocean.mdx": "The Ocean and Its Biomes",
+  "creatures.mdx": "Creatures of the Sea",
+  "creatures": {
+    "name": "Creature pages",
+    "icon": "Fish"
+  },
+  "food.mdx": "Food",
+  "deposits.mdx": "Sea-floor Deposits",
+  "metals.mdx": "Metals and Alloys",
+  "workshop.mdx": "Workshop Materials",
+  "diving.mdx": "Diving",
+  "hard_suit.mdx": "The Hard Suit",
+  "furnace.mdx": "The Crucible Furnace",
+  "iron.mdx": "Iron and Steel",
+  "distillation.mdx": "Distillation",
+  "acids.mdx": "Salts and Acids",
+  "plastics.mdx": "Resin, Foam and Acrylic",
+  "steam.mdx": "Steam Power",
+  "electricity.mdx": "Electricity",
+  "wind_and_sea.mdx": "Wind and Sea Power",
+  "deep_metals.mdx": "Nickel, Stainless Steel and Titanium",
+  "seeps.mdx": "Cold Seeps and Whale Falls",
+  "wrecks.mdx": "Deep Wrecks",
+  "shipyard.mdx": "The Shipyard and the Mk1 Submarine",
+  "modules.mdx": "Submarine Modules",
+  "mk2.mdx": "The Mk2 Submarine",
+  "reference.mdx": "Tables and Numbers"
+}

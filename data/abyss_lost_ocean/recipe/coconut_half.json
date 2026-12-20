@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "abyss_lost_ocean:coconut",
+    "#abyss_lost_ocean:coconut_openers"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:coconut_half",
+    "count": 2
+  }
+}

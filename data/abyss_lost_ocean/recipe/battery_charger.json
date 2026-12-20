@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BLB",
+    "CKC"
+  ],
+  "key": {
+    "B": "#c:ingots/brass",
+    "L": "abyss_lost_ocean:light_bulb",
+    "C": "abyss_lost_ocean:insulated_cable",
+    "K": "abyss_lost_ocean:bakelite_block"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:battery_charger",
+    "count": 1
+  }
+}

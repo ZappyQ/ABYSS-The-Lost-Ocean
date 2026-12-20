@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "S S",
+    " S "
+  ],
+  "key": {
+    "F": "#abyss_lost_ocean:fittings",
+    "S": "#c:plates/stainless_steel"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:gas_bottle",
+    "count": 2
+  }
+}

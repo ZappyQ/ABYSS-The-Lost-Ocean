@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "C C",
+    "CCC"
+  ],
+  "key": {
+    "C": "abyss_lost_ocean:stoneware_clay"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:unfired_stoneware_jug",
+    "count": 2
+  }
+}

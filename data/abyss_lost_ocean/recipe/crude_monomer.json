@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "abyss_lost_ocean:acetone",
+    "abyss_lost_ocean:wood_spirit",
+    "abyss_lost_ocean:methane_bottle",
+    "abyss_lost_ocean:oil_of_vitriol"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:crude_monomer",
+    "count": 2
+  }
+}

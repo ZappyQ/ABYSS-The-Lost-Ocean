@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "#c:ingots/lead"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:lead_block",
+    "count": 1
+  }
+}

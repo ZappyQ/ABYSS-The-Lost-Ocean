@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CFC",
+    "K K",
+    "CGC"
+  ],
+  "key": {
+    "C": "#c:ingots/copper",
+    "F": "#abyss_lost_ocean:fittings",
+    "K": "#abyss_lost_ocean:cordage",
+    "G": "abyss_lost_ocean:gasket"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:lime_scrubber",
+    "count": 1
+  }
+}

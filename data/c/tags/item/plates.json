@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:plates/lead",
+    "#c:plates/copper",
+    "#c:plates/steel",
+    "#c:plates/stainless_steel",
+    "#c:plates/titanium"
+  ]
+}

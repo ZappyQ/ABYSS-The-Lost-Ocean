@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": "#c:raw_materials/lead",
+  "result": {
+    "id": "abyss_lost_ocean:lead_ingot",
+    "count": 1
+  },
+  "experience": 0.5,
+  "cookingtime": 100,
+  "group": "lead_ingot"
+}

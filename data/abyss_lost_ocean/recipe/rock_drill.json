@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RMR",
+    "PGP",
+    "SCS"
+  ],
+  "key": {
+    "R": "abyss_lost_ocean:hydraulic_ram",
+    "M": "abyss_lost_ocean:electric_motor",
+    "P": "#c:plates/steel",
+    "G": "abyss_lost_ocean:gasket",
+    "S": "#c:ingots/steel",
+    "C": "abyss_lost_ocean:submarine_cable"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:rock_drill",
+    "count": 1
+  }
+}

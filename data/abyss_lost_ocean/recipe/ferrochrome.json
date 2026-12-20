@@ -1,0 +1,20 @@
+{
+  "type": "abyss_lost_ocean:arc_furnace",
+  "input": {
+    "in1": {
+      "id": "abyss_lost_ocean:chromite",
+      "count": 4
+    },
+    "in2": {
+      "id": "abyss_lost_ocean:petroleum_coke",
+      "count": 2
+    },
+    "in3": "#minecraft:sand"
+  },
+  "output": {
+    "out1": {
+      "id": "abyss_lost_ocean:ferrochrome",
+      "count": 2
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "abyss_lost_ocean:bronze_helmet",
+    "abyss_lost_ocean:bronze_chestplate",
+    "abyss_lost_ocean:bronze_leggings",
+    "abyss_lost_ocean:bronze_boots",
+    "abyss_lost_ocean:steel_helmet",
+    "abyss_lost_ocean:steel_chestplate",
+    "abyss_lost_ocean:steel_leggings",
+    "abyss_lost_ocean:steel_boots"
+  ]
+}

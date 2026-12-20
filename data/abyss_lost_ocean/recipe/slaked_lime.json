@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "abyss_lost_ocean:quicklime",
+    "abyss_lost_ocean:quicklime",
+    "abyss_lost_ocean:quicklime",
+    "minecraft:potion"
+  ],
+  "result": {
+    "id": "abyss_lost_ocean:slaked_lime",
+    "count": 3
+  }
+}
