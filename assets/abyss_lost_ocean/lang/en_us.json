@@ -1591,5 +1591,12 @@
   "item.abyss_lost_ocean.multipolar_dynamo.tip": "Stroke it with magnetite to give it its first field",
   "item.abyss_lost_ocean.windmill.tip": "Sails go on the front, the drive comes out of the back. Build it high and in the open",
   "item.abyss_lost_ocean.wave_buoy.tip": "Place on open water at least 4 blocks deep and join it with a cable",
-  "item.abyss_lost_ocean.tidal_turbine.tip": "Place under water facing along a channel: narrow, shallow straits run fastest"
+  "item.abyss_lost_ocean.tidal_turbine.tip": "Place under water facing along a channel: narrow, shallow straits run fastest",
+  "item.abyss_lost_ocean.crucible_recipe": "Crucible furnace",
+  "item.abyss_lost_ocean.arc_furnace_recipe": "Arc furnace",
+  "item.abyss_lost_ocean.forging_recipe": "Smith's anvil",
+  "item.abyss_lost_ocean.rolling_recipe": "Rolling mill",
+  "item.abyss_lost_ocean.distillation_recipe": "Copper retort",
+  "item.abyss_lost_ocean.leaching_recipe": "Leaching cauldron",
+  "item.abyss_lost_ocean.curing_recipe": "Curing mould"
 }

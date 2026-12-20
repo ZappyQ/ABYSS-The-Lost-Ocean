@@ -1,5 +1,5 @@
 {
-  "type": "abyss_lost_ocean:distillation",
+  "type": "abyss_lost_ocean:distillation_recipe",
   "input": {
     "in1": {
       "id": "abyss_lost_ocean:wood_spirit",

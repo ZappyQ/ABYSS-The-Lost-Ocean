@@ -5,25 +5,25 @@
   "minecraft:crafting_shapeless": [
     "minecraft:crafting_table"
   ],
-  "abyss_lost_ocean:crucible": [
+  "abyss_lost_ocean:crucible_recipe": [
     "abyss_lost_ocean:crucible_furnace"
   ],
-  "abyss_lost_ocean:arc_furnace": [
+  "abyss_lost_ocean:arc_furnace_recipe": [
     "abyss_lost_ocean:arc_furnace"
   ],
-  "abyss_lost_ocean:forging": [
+  "abyss_lost_ocean:forging_recipe": [
     "abyss_lost_ocean:smith_anvil"
   ],
-  "abyss_lost_ocean:rolling": [
+  "abyss_lost_ocean:rolling_recipe": [
     "abyss_lost_ocean:rolling_mill"
   ],
-  "abyss_lost_ocean:distillation": [
+  "abyss_lost_ocean:distillation_recipe": [
     "abyss_lost_ocean:copper_retort"
   ],
-  "abyss_lost_ocean:leaching": [
+  "abyss_lost_ocean:leaching_recipe": [
     "abyss_lost_ocean:leaching_cauldron"
   ],
-  "abyss_lost_ocean:curing": [
+  "abyss_lost_ocean:curing_recipe": [
     "abyss_lost_ocean:curing_mould"
   ]
 }
