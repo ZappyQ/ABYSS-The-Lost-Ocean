@@ -1592,11 +1592,11 @@
   "item.abyss_lost_ocean.windmill.tip": "Sails go on the front, the drive comes out of the back. Build it high and in the open",
   "item.abyss_lost_ocean.wave_buoy.tip": "Place on open water at least 4 blocks deep and join it with a cable",
   "item.abyss_lost_ocean.tidal_turbine.tip": "Place under water facing along a channel: narrow, shallow straits run fastest",
-  "item.abyss_lost_ocean.crucible_recipe": "Crucible furnace",
-  "item.abyss_lost_ocean.arc_furnace_recipe": "Arc furnace",
-  "item.abyss_lost_ocean.forging_recipe": "Smith's anvil",
-  "item.abyss_lost_ocean.rolling_recipe": "Rolling mill",
-  "item.abyss_lost_ocean.distillation_recipe": "Copper retort",
-  "item.abyss_lost_ocean.leaching_recipe": "Leaching cauldron",
-  "item.abyss_lost_ocean.curing_recipe": "Curing mould"
+  "recipe_type.abyss_lost_ocean.crucible": "Crucible furnace",
+  "recipe_type.abyss_lost_ocean.arc_furnace": "Arc furnace",
+  "recipe_type.abyss_lost_ocean.forging": "Smith's anvil",
+  "recipe_type.abyss_lost_ocean.rolling": "Rolling mill",
+  "recipe_type.abyss_lost_ocean.distillation": "Copper retort",
+  "recipe_type.abyss_lost_ocean.leaching": "Leaching cauldron",
+  "recipe_type.abyss_lost_ocean.curing": "Curing mould"
 }
