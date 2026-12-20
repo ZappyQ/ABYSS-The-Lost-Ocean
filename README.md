@@ -24,6 +24,7 @@ You wake up on a small tropical island after a shipwreck. The islands have almos
 
 - Create a **new world**. The ocean world only generates in new worlds.
 - You get the **Abyss Guide** book when you first join. It covers every machine, recipe and creature, with diagrams.
+- The same guide is online: [ABYSS wiki](https://moddedmc.wiki/en/project/abyss-lost-ocean/latest), with every item, recipe and creature.
 - Install **JEI** to look up recipes for every machine. **Jade** shows what a machine is doing when you look at it.
 
 ## Compatibility
