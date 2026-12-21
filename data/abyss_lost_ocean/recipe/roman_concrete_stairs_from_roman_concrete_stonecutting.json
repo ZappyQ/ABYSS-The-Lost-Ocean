@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "abyss_lost_ocean:roman_concrete",
+  "result": {
+    "id": "abyss_lost_ocean:roman_concrete_stairs",
+    "count": 1
+  }
+}

@@ -81,6 +81,17 @@
     "abyss_lost_ocean:compound_engine",
     "abyss_lost_ocean:multipolar_dynamo",
     "abyss_lost_ocean:wave_buoy",
-    "abyss_lost_ocean:tidal_turbine"
+    "abyss_lost_ocean:tidal_turbine",
+    "abyss_lost_ocean:pumice",
+    "abyss_lost_ocean:scoria",
+    "abyss_lost_ocean:scoria_bricks",
+    "abyss_lost_ocean:scoria_brick_stairs",
+    "abyss_lost_ocean:scoria_brick_slab",
+    "abyss_lost_ocean:scoria_brick_wall",
+    "abyss_lost_ocean:roman_concrete",
+    "abyss_lost_ocean:roman_concrete_stairs",
+    "abyss_lost_ocean:roman_concrete_slab",
+    "abyss_lost_ocean:roman_concrete_wall",
+    "abyss_lost_ocean:fumarole"
   ]
 }

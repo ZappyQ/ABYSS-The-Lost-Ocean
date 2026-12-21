@@ -2,6 +2,8 @@
   "replace": false,
   "values": [
     "abyss_lost_ocean:fire_brick_wall",
-    "abyss_lost_ocean:seep_carbonate_brick_wall"
+    "abyss_lost_ocean:seep_carbonate_brick_wall",
+    "abyss_lost_ocean:scoria_brick_wall",
+    "abyss_lost_ocean:roman_concrete_wall"
   ]
 }

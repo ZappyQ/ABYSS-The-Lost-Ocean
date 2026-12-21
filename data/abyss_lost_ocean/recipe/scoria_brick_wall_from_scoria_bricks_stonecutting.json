@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "abyss_lost_ocean:scoria_bricks",
+  "result": {
+    "id": "abyss_lost_ocean:scoria_brick_wall",
+    "count": 1
+  }
+}

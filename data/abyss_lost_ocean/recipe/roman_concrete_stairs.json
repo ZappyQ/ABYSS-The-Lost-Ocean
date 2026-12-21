@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "abyss_lost_ocean:roman_concrete"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:roman_concrete_stairs",
+    "count": 4
+  }
+}

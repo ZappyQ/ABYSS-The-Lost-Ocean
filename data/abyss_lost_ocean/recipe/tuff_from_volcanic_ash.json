@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "abyss_lost_ocean:volcanic_ash"
+  },
+  "result": {
+    "id": "minecraft:tuff",
+    "count": 2
+  }
+}

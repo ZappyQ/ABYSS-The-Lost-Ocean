@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "AAA",
+    "LP "
+  ],
+  "key": {
+    "A": "abyss_lost_ocean:volcanic_ash",
+    "L": "abyss_lost_ocean:slaked_lime",
+    "P": "abyss_lost_ocean:pumice"
+  },
+  "result": {
+    "id": "abyss_lost_ocean:roman_concrete",
+    "count": 6
+  },
+  "group": "roman_concrete"
+}
